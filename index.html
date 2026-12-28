@@ -1,418 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Viki Val</title>
-    <link rel="icon" type="image/x-icon" href="./img/favicon.ico" />
+    <meta name="description" content="Viki Val, product engineer and ex-founder based in Central Europe. AI applications, developer tools, and the infrastructure under them." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f6f8" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1013" />
+    <link rel="icon" href="./img/favicon.ico" />
 
-    <link rel="stylesheet" href="css/app.css" />
+    <meta property="og:title" content="Viki Val" />
+    <meta property="og:description" content="Product engineer and ex-founder. AI applications, developer tools, and the infrastructure under them." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vik.ink" />
+    <meta property="og:image" content="https://vik.ink/img/photo.jpeg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@vikiival" />
+
+    <script>
+      // Apply a saved theme before first paint.
+      try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-      integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <script type="text/javascript" src="js/index.js"></script>
-
-    <meta
-      property="og:title"
-      content="Viki Val — Open-Source Builder & Crypto Researcher"
-    />
-    <meta
-      property="og:description"
-      content="Viki Val is open-source builder and crypto researcher focused on practical blockchain systems, AI agents, and shipping products."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="/img/photo.webp" />
-    <!-- <meta property="og:url" content="https://personal-domain.xyz" /> -->
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/app.css" />
+    <script type="module" src="js/main.js"></script>
   </head>
 
   <body>
-    <header>
-      <div class="headerContent">
-        <div id="theme">
-          <button id="theme-switcher" type="button">
-            <span class="button-inside">
-              <i class="fas fa-moon" id="theme-icon"></i>
-              <span id="switch-label">Switch to dark</span>
-            </span>
-          </button>
-        </div>
-        <h1 id="title">Viki Val</h1>
-        <h2 id="subtitle">experimental crypto & ai wizard ✨</h2>
-        <a href="#about">
-          <!-- TODO -->
-          <p class="fas fa-arrow-down fa-3x" id="moveDown" aria-hidden="true"></p>
-        </a>
-      </div>
-    </header>
+    <a class="skip micro" href="#profile">Skip to content</a>
+    <canvas class="rocket" aria-hidden="true"></canvas>
 
     <main>
-      <div class="section-title" id="about">
-        <div class="separator"></div>
-        <h2 class="section-title">About me</h2>
-      </div>
+      <!-- Hero ————————————————————————————————————————————— -->
+      <section class="hero" id="top" aria-label="Introduction">
+        <canvas aria-hidden="true"></canvas>
+        <div class="wrap">
+          <button class="sky" type="button" data-sky data-theme-toggle aria-label="Switch theme"></button>
+          <div class="intro">
+            <h1>Viki Val</h1>
+            <p class="lede">Product engineer &amp; ex-founder. <em>I build products end to end, from the protocol to the&nbsp;pixel.</em></p>
+          </div>
 
-      <div class="about content-margin">
-        <div class="left">
-          <p>
-            Hi, I'm Viki. I build open-source software and study how blockchains
-            and AI agents can work together. With a
-            <b>strong foundation in software engineering</b>, I'm driven to make
-            decentralized systems practical and accessible.
-          </p>
-          <p>
-            I've spent years
-            <b>leading and shipping products across multiple ecosystems</b>,
-            coordinating communities of contributors, and turning research into
-            real applications.
-          </p>
-          <p>
-            I maintain open-source projects, <b>publish in academic journals</b>,
-            and compete in hackathons. I enjoy the full cycle from idea to
-            implementation.
-          </p>
-          <p>
-            Most of my work is in <b>TypeScript, Rust, and Solidity</b>. I like
-            non-trivial problems and finding the most practical solution.
-          </p>
-          <p>If you are working on something interesting, I'd like to hear about it.</p>
-        </div>
-        <div class="right profile-block">
-          <img
-            src="img/photo.webp"
-            alt="Photo of Viki Val"
-
-            loading="lazy"
-          />
-          <div class="social-media-icons">
-            <a
-              href="https://www.linkedin.com/in/vikival"
-              target="_blank"
-              aria-label="LinkedIn"
-              ><i class="fab fa-linkedin social-media-icon" aria-hidden="true"></i
-            ></a>
-            <!-- <a href="mailto:vikiival@kodadot.xyz" target="_blank"><i class="fas fa-at social-media-icon"></i></a> -->
-            <a href="https://x.com/vikiival" target="_blank" aria-label="X"
-              ><i class="fab fa-twitter social-media-icon" aria-hidden="true"></i
-            ></a>
-            <a href="https://github.com/vikiival" target="_blank" aria-label="GitHub"
-              ><i class="fab fa-github social-media-icon" aria-hidden="true"></i
-            ></a>
-            <!-- <a href="./assets/VikiVal_CV.pdf" target="__blank"><i class="fas fa-file social-media-icon"></i></a> -->
+          <div class="plate" aria-hidden="true">
+            <div class="orb" data-orb></div>
           </div>
         </div>
-      </div>
+      </section>
 
-      <div>
-        <div class="section-title" id="work">
-          <div class="separator"></div>
-          <h2 class="section-title">Work experience</h2>
-        </div>
+      <div class="wrap">
+        <!-- Profile ——————————————————————————————————————— -->
+        <section id="profile" class="profile reveal" aria-label="Profile">
+          <img src="img/avatar.webp" width="352" height="344" alt="Pixel-art self-portrait: a bear in a dark coat and brown hat, holding a green frog." loading="lazy" decoding="async" />
+          <p class="statement">I can win a hackathon in a weekend or build a company over six&nbsp;years. <span>I&rsquo;ve done both from an empty&nbsp;repo.</span></p>
+        </section>
 
-        <!-- <div class="content-margin margin-bottom-2">
-          <h3>Principal Crypto Engineer</h3>
-          <span class="year">2025 — 2025</span>
-          <h4><a href="https://vacuumlabs.com">VacuumLabs</a></h4>
-          <p>Full-stack React, Next.js, Hono & Solidity</p>
-        </div> -->
+        <!-- Work ————————————————————————————————————————— -->
+        <section id="work" class="sheet" aria-labelledby="work-h">
+          <h2 class="sheet-title" id="work-h">Work</h2>
 
-        <div class="content-margin margin-bottom-2">
-          <h3>Co-founder</h3>
-          <span class="year">2020 — 2025</span>
-          <h4><a href="https://kodadot.xyz">KodaDot</a></h4>
-          <p>Vue/Nuxt, Cloudflare workers, Solidity, Substrate & Rust</p>
-        </div>
+          <ol class="rows">
+            <li><a class="row" href="https://collectnow.app" target="_blank" rel="noopener"><span class="y">2026–</span><span class="t">CollectNow</span><i class="lead"></i><span class="d">Overdue invoices, AI mediation</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://vacuumlabs.com" target="_blank" rel="noopener"><span class="y">2025</span><span class="t">VacuumLabs</span><i class="lead"></i><span class="d">Principal engineer, contract</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://x511.org" target="_blank" rel="noopener"><span class="y">2026</span><span class="t">x511</span><i class="lead"></i><span class="d">Identity-check middleware</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://koda.art" target="_blank" rel="noopener"><span class="y">2020–25</span><span class="t">KodaDot</span><i class="lead"></i><span class="d">Co-founder, NFT marketplace</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://github.com/vikiival/timestral-mlx" target="_blank" rel="noopener"><span class="y">2026</span><span class="t">timestral-mlx</span><i class="lead"></i><span class="d">Forecasting on Apple MLX</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><div class="row"><span class="y">2026</span><span class="t">pea</span><i class="lead"></i><span class="d">Mac app for small tasks</span><span class="go"><span aria-hidden="true">wip</span><span class="visually-hidden">(in progress)</span></span></div></li>
+          </ol>
+        </section>
 
-        <div class="content-margin margin-bottom-2">
-          <h3>Software Developer</h3>
-          <span class="year">2019 — 2021</span>
-          <h4><a href="https://uteg.sk">United Technologies</a></h4>
-          <p>Full-stack React, Spring, React Native, Nuxt.js</p>
-        </div>
+        <!-- Research ————————————————————————————————————— -->
+        <section id="research" class="sheet" aria-labelledby="research-h">
+          <h2 class="sheet-title" id="research-h">Research</h2>
 
-        <div class="content-margin margin-bottom-2">
-          <h3>Co-founder</h3>
-          <span class="year">2019 — 2020</span>
-          <h4><a href="https://vue-polkadot.js.org">vue-polkadot</a></h4>
-          <p>
-            Reimplemented
-            <a href="https://polkadot.js.org/apps">polkadot.js.org</a> into Vue
-          </p>
-        </div>
+          <ol class="rows">
+            <li><div class="row"><span class="y">2026</span><span class="t">Blockchain architecture for public services</span><i class="lead"></i><span class="d">PhD thesis</span></div></li>
+            <li><a class="row" href="https://link.springer.com/article/10.1007/s10586-025-05183-6" target="_blank" rel="noopener"><span class="y">2025</span><span class="t">Unispell: universal adapter for interoperability</span><i class="lead"></i><span class="d">Cluster Computing</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://doi.org/10.3389/fbloc.2024.1413840" target="_blank" rel="noopener"><span class="y">2024</span><span class="t">Protocol for unifying cross-chain liquidity</span><i class="lead"></i><span class="d">Frontiers in Blockchain</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://doi.org/10.1145/3605098.3636137" target="_blank" rel="noopener"><span class="y">2024</span><span class="t">Cross-chain payments on blockchain networks</span><i class="lead"></i><span class="d">ACM SAC</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://doi.org/10.1109/BCCA62388.2024.10844491" target="_blank" rel="noopener"><span class="y">2024</span><span class="t">Interlinked transactions for apartment bookings</span><i class="lead"></i><span class="d">IEEE BCCA</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://doi.org/10.1109/BRAINS63024.2024.10732282" target="_blank" rel="noopener"><span class="y">2024</span><span class="t">Cross-chain NFT sharing on Polkadot</span><i class="lead"></i><span class="d">IEEE BRAINS</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://doi.org/10.1109/ICBC59979.2024.10634390" target="_blank" rel="noopener"><span class="y">2024</span><span class="t">Proxy staking accounts based on NFTs</span><i class="lead"></i><span class="d">IEEE ICBC</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://doi.org/10.1109/BCCA58897.2023.10338906" target="_blank" rel="noopener"><span class="y">2023</span><span class="t">ParaSpell XCM SDK</span><i class="lead"></i><span class="d">IEEE BCCA</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://doi.org/10.1109/ICBC56567.2023.10174872" target="_blank" rel="noopener"><span class="y">2023</span><span class="t">Enhancing XCMP interoperability</span><i class="lead"></i><span class="d">IEEE ICBC</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://doi.org/10.1109/ICECET55527.2022.9872938" target="_blank" rel="noopener"><span class="y">2022</span><span class="t">Sharing fungible assets across Polkadot</span><i class="lead"></i><span class="d">IEEE ICECET</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://doi.org/10.1109/ELMAR.2019.8918650" target="_blank" rel="noopener"><span class="y">2019</span><span class="t">Blockchain-based car-sharing platform</span><i class="lead"></i><span class="d">ELMAR</span><span class="go" aria-hidden="true">↗</span></a></li>
+          </ol>
+        </section>
 
-        <div class="content-margin margin-bottom-2">
-          <h3>Frontend Developer</h3>
-          <span class="year">2017 — 2019</span>
-          <h4><a href="https://www.ciklum.com">CN Group</a></h4>
-          <p>React / Angular</p>
-        </div>
-      </div>
+        <!-- Recognition —————————————————————————————————— -->
+        <section id="recognition" class="sheet" aria-labelledby="recognition-h">
+          <h2 class="sheet-title" id="recognition-h">Recognition</h2>
 
-      <div>
-        <div class="section-title" id="education">
-          <div class="separator"></div>
-          <h2 class="section-title">Education</h2>
-        </div>
+          <ol class="rows">
+            <li><a class="row" href="https://devfolio.co/projects/fama-5b40" target="_blank" rel="noopener"><span class="y">2026</span><span class="t">ETHPrague, Swarm track</span><i class="lead"></i><span class="d">fama</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><div class="row"><span class="y">2025</span><span class="t">ETHBratislava, 1st</span><i class="lead"></i><span class="d">Zhar</span></div></li>
+            <li><div class="row"><span class="y">2025</span><span class="t">sub0 HACK, 2nd</span><i class="lead"></i><span class="d">Arkiv track</span></div></li>
+            <li><a class="row" href="https://devfolio.co/projects/orbitalk-ai-9f13" target="_blank" rel="noopener"><span class="y">2025</span><span class="t">ETHSF, Coinbase 2nd</span><i class="lead"></i><span class="d">Orbitalk AI</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://devfolio.co/projects/uniframe-85aa" target="_blank" rel="noopener"><span class="y">2024</span><span class="t">ETHDenver, 1st Polkadot</span><i class="lead"></i><span class="d">Uniframe</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://devfolio.co/projects/zkpass-813e" target="_blank" rel="noopener"><span class="y">2024</span><span class="t">ZK Hack Kraków, 3rd Mina</span><i class="lead"></i><span class="d">zkPass</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://devfolio.co/projects/quire-9c8d" target="_blank" rel="noopener"><span class="y">2023</span><span class="t">ETHPrague, Taiko prize</span><i class="lead"></i><span class="d">Quire</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li><a class="row" href="https://devpost.com/software/kodadot-moonsama" target="_blank" rel="noopener"><span class="y">2022</span><span class="t">Polkadot North America, 1st NFT</span><i class="lead"></i><span class="d">KodaDot × Moonsama</span><span class="go" aria-hidden="true">↗</span></a></li>
+            <li class="gap" data-label="Grants"><div class="row"><span class="y">2024–25</span><span class="t">Proof-of-attendance app</span><i class="lead"></i><span class="d">Polkadot Treasury</span></div></li>
+            <li><div class="row"><span class="y">2023–25</span><span class="t">On-chain NFT indexer</span><i class="lead"></i><span class="d">Web3 Foundation</span></div></li>
+            <li><div class="row"><span class="y">2019–20</span><span class="t">PolkadotJS utilities in Vue</span><i class="lead"></i><span class="d">Web3 Foundation</span></div></li>
+          </ol>
+        </section>
 
-        <div class="content-margin margin-bottom-2">
-          <h3>Phd. in Applied Informatics</h3>
-          <span class="year">2021 - now</span>
-          <h4>STU FIIT</h4>
-          <p>Thesis: Internet of Value</p>
-        </div>
+        <!-- Education ————————————————————————————————————— -->
+        <section id="education" class="sheet" aria-labelledby="education-h">
+          <h2 class="sheet-title" id="education-h">Education</h2>
 
-        <div class="content-margin margin-bottom-2">
-          <h3>Ing. in Software Engineering</h3>
-          <span class="year">2019 - 2021</span>
-          <h4>STU FIIT</h4>
-          <p>Thesis: Universal asset sharing on blockchain</p>
-        </div>
+          <ol class="rows">
+            <li><div class="row"><span class="y">2021–26</span><span class="t">PhD, applied informatics</span><i class="lead"></i><span class="d">STU FIIT</span></div></li>
+            <li><div class="row"><span class="y">2019–21</span><span class="t">Ing., software engineering</span><i class="lead"></i><span class="d">STU FIIT</span></div></li>
+            <li><div class="row"><span class="y">2016–19</span><span class="t">Bc., informatics</span><i class="lead"></i><span class="d">STU FIIT</span></div></li>
+          </ol>
+        </section>
 
-        <div class="content-margin">
-          <h3>Bc. in Informatics</h3>
-          <span class="year">2016 - 2019</span>
-          <h4>STU FIIT</h4>
-          <p>Thesis: Blockchain-based car-sharing platform</p>
-        </div>
-      </div>
+        <!-- Contact ——————————————————————————————————————— -->
+        <section id="contact" class="contact reveal" aria-labelledby="contact-h">
+          <h2 class="visually-hidden" id="contact-h">Contact</h2>
+          <p class="statement">Working on something interesting? <span>I&rsquo;d like to hear about it.</span></p>
+          <ul class="links">
+            <li><a href="https://x.com/vikiival" target="_blank" rel="noopener me">X ↗</a></li>
+            <li><a href="https://github.com/vikiival" target="_blank" rel="noopener me">GitHub ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/vikival" target="_blank" rel="noopener me">LinkedIn ↗</a></li>
+            <li><a href="https://orcid.org/0000-0002-2688-2617" target="_blank" rel="noopener me">ORCID ↗</a></li>
+          </ul>
+        </section>
 
-      <div>
-        <div class="section-title" id="awards">
-          <div class="separator"></div>
-          <h2 class="section-title">Hackhatons</h2>
-        </div>
-
-        <div class="content-margin">
-          <h3>3rd in Mina Category</h3>
-          <span class="year">2024</span>
-          <h4>zkKrakow (zkPass)</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>1st in Polkadot Category</h3>
-          <span class="year">2024</span>
-          <h4>ETH Denver (Uniframe)</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>Hackathon Prize from Taiko</h3>
-          <span class="year">2023</span>
-          <h4>ETH Prague (Quire)</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>1st in NFT Category</h3>
-          <span class="year">2022</span>
-          <h4>Polkadot: North America (KodaDot: Moonsama)</h4>
-        </div>
-      </div>
-
-      <div>
-        <div class="section-title" id="grants">
-          <div class="separator"></div>
-          <h2 class="section-title">Grants</h2>
-        </div>
-
-        <div class="content-margin">
-          <h3>Polkadot native POAP app</h3>
-          <span class="year">2024-2025</span>
-          <h4>Polkadot Treasury</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>Decentralized onchain NFT Indexer</h3>
-          <span class="year">2023-2025</span>
-          <h4>Web3 Foundation</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>PolkadotJS utilities in Vue</h3>
-          <span class="year">2019-2020</span>
-          <h4>Web3 Foundation</h4>
-        </div>
-      </div>
-
-      <div>
-        <div class="section-title" id="publications">
-          <div class="separator"></div>
-          <h2 class="section-title">Publications</h2>
-        </div>
-
-        <div class="content-margin">
-          <h3>Protocol for Unifying Cross-chain Liquidity</h3>
-          <span class="year">2024</span>
-          <h4>Frontiers in Blockchain</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>Cross-Chain Payments on Blockchain Networks</h3>
-          <span class="year">2024</span>
-          <h4>Symposium on Applied Computing</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>Interlinked Transactions for Apartment Bookings</h3>
-          <span class="year">2024</span>
-          <h4>International Conference on Blockchain Computing and Applications</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>Cross-Chain NFT Sharing on Polkadot</h3>
-          <span class="year">2024</span>
-          <h4>
-            Conference on Blockchain Research &amp; Applications for Innovative
-            Networks and Services
-          </h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>Proxy Staking Accounts Based on NFTs</h3>
-          <span class="year">2024</span>
-          <h4>IEEE ICBC</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>Enhancing XCMP Interoperability</h3>
-          <span class="year">2023</span>
-          <h4>IEEE ICBC</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>ParaSpell XCM SDK for Polkadot</h3>
-          <span class="year">2023</span>
-          <h4>International Conference on Blockchain Computing and Applications</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>Sharing Fungible Assets Across Polkadot</h3>
-          <span class="year">2022</span>
-          <h4>International Conference on Electrical, Computer and Energy</h4>
-        </div>
-
-        <div class="content-margin">
-          <h3>Blockchain Based Car-Sharing Platform</h3>
-          <span class="year">2019</span>
-          <h4>International Symposium ELMAR</h4>
-        </div>
-      </div>
-
-      <!-- <div>
-            <div class="section-title" id="courses">
-                <div class="separator"></div>
-                <h2 class="section-title">Courses</h2>
-            </div>
-
-            <div class="content-margin">
-                <h3>Some course</h3><span class="year">2021</span>
-                <h4>some description</h4>
-            </div>
-        </div> -->
-
-      <div>
-        <div class="section-title" id="skills">
-          <div class="separator"></div>
-          <h2 class="section-title">Tech Skills</h2>
-        </div>
-
-        <div class="content-margin margin-bottom-2">
-          <h3>Backend Development</h3>
-          <p>
-            TypeScript (Serverless, NestJS), Rust (WASM, Axum), Java (Spring)
-          </p>
-        </div>
-
-        <div class="content-margin margin-bottom-2">
-          <h3>Frontend Development</h3>
-          <p>TypeScript (Next.js, Nuxt, Tailwind)</p>
-        </div>
-
-        <div class="content-margin margin-bottom-2">
-          <h3>Mobile Development</h3>
-          <p>React Native for cross-platform applications</p>
-        </div>
-
-        <div class="content-margin margin-bottom-2">
-          <h3>Blockchain Development</h3>
-          <p>
-            Rust (Substrate, ink!), Solidity (OZ, Solady, Uniswap v4), Mina
-            (Protokit)
-          </p>
-        </div>
-
-        <div class="content-margin">
-          <h3>Software Engineering Tools</h3>
-          <p>Foundry, Hardhat, The Graph, SQD.dev</p>
-        </div>
-      </div>
-
-      <div>
-        <div class="section-title" id="skills">
-          <div class="separator"></div>
-          <h2 class="section-title">Soft Skills</h2>
-        </div>
-
-        <div class="content-margin margin-bottom-2">
-          <h3>Leadership and Team Management</h3>
-          <p>Leading 130+ OSS contributors at KodaDot</p>
-        </div>
-
-        <div class="content-margin margin-bottom-2">
-          <h3>Problem-Solving</h3>
-          <p>Analyze, research, and bring innovative solutions in blockchain</p>
-        </div>
-
-        <div class="content-margin margin-bottom-2">
-          <h3>Communication</h3>
-          <p>Fostered productive relationships with clients and team members</p>
-        </div>
-
-        <div class="content-margin margin-bottom-2">
-          <h3>First-Mover</h3>
-          <p>Exploring and adopting new technologies and frameworks</p>
-        </div>
-
-        <div class="content-margin">
-          <h3>Education and Mentorship</h3>
-          <p>Shared knowledge as a lecturer and meetup organizer</p>
-        </div>
+        <!-- Where the rocket lands -->
+        <div class="pad" data-pad aria-hidden="true"></div>
       </div>
     </main>
-
-    <footer>
-      <div id="copyright">
-        <!-- <i class="fas fa-copyright"></i> -->
-        <span>&copy Viki Val, 2026</span>
-      </div>
-      <div id="source">
-        <a
-          href="https://openai.com/codex"
-          target="_blank"
-        >
-          <i class="fas fa-code"><span> with 💙 by Codex</span></i>
-        </a>
-      </div>
-      <div id="cc">
-        <a
-          href="https://creativecommons.org/licenses/by-nc-nd/4.0/"
-          aria-label="Creative Commons License"
-        >
-          <i class="fab fa-creative-commons footer-icon" aria-hidden="true"></i>
-          <i class="fab fa-creative-commons-by footer-icon" aria-hidden="true"></i>
-          <i class="fab fa-creative-commons-nc footer-icon" aria-hidden="true"></i>
-          <i class="fab fa-creative-commons-nd footer-icon" aria-hidden="true"></i>
-        </a>
-      </div>
-    </footer>
   </body>
 </html>
