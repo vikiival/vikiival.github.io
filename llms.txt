@@ -1,0 +1,40 @@
+# Viki Val
+
+> Product engineer and ex-founder, based in Central Europe. Builds products from an empty repo to production: AI applications, developer tools and the infrastructure under them. Co-founded KodaDot and ran its engineering for six years. PhD in applied informatics.
+
+## Where Viki excels
+
+- Greenfield products: going from idea to a working, shipped product fast, alone or with a small team. Several hackathon wins, including ETHBratislava 1st and ETHDenver 1st in the Polkadot track.
+- AI applications: LLM agents and RAG in real workflows, such as CollectNow, where an agent negotiates overdue invoices within limits the creditor sets.
+- Full-stack TypeScript: Vue/Nuxt, React/Next.js, NestJS, and serverless on Cloudflare Workers and D1.
+- Data and infrastructure: production indexers, GraphQL APIs, and migrating 100GB+ of live data to Cloudflare and Postgres with no downtime.
+- Blockchain systems: Solidity and EVM integrations, Polkadot/Substrate, cross-chain transfers (XCM), wallets and on-chain transaction flows. About ten peer-reviewed papers on the subject.
+- Leading open source: grew KodaDot from an empty repo to the most active app in the Polkadot ecosystem on GitHub, with 130+ contributors.
+
+## Services
+
+- Build an MVP or a new product from scratch, end to end.
+- Forward deployed engineering: working inside your team or with your customers to get AI and product integrations into production.
+- Add AI features to an existing product: agents, RAG and LLM workflows.
+- Technical lead or fractional CTO for an early-stage team.
+- Web3 engineering: smart contracts, indexers, wallet and exchange integrations.
+- Infrastructure and data work: migrations, APIs and serverless backends.
+- Rapid prototypes and proofs of concept.
+- Consulting on product, architecture and AI strategy.
+- Talks and workshops on AI agents, product engineering and blockchain.
+
+## Work
+
+- [CollectNow](https://collectnow.app): overdue invoices with AI-mediated payment negotiation (2026–)
+- [x511](https://x511.org): identity-check middleware (2026)
+- [timestral-mlx](https://github.com/vikiival/timestral-mlx): time-series forecasting on Apple MLX (2026)
+- [VacuumLabs](https://vacuumlabs.com): principal engineer on contract (2025)
+- [KodaDot](https://koda.art): co-founder and CTO of an open-source NFT marketplace (2020–2025)
+
+## Contact
+
+- [Website](https://vik.ink)
+- [X](https://x.com/vikiival)
+- [GitHub](https://github.com/vikiival)
+- [LinkedIn](https://www.linkedin.com/in/vikival)
+- [ORCID](https://orcid.org/0000-0002-2688-2617)
